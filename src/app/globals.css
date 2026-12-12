@@ -579,3 +579,5 @@ body { background: radial-gradient(1200px 600px at 85% -10%, #fbf3e4 0%, transpa
   }
 }
 .faq { max-width: var(--max); margin-inline: auto; }
+.cadeau::before { width: 10px; background: linear-gradient(90deg, rgba(169, 130, 63, 0.06), rgba(169, 130, 63, 0.16), rgba(169, 130, 63, 0.06)); }
+button, a, summary, [role="button"] { touch-action: manipulation; }
